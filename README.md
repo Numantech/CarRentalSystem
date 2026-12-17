@@ -19,11 +19,11 @@ A simple car rental API developed using .NET 8, ASP.NET Core Web API, Entity Fra
 
 Example:
 
-```json
+json
 "ConnectionStrings": {
   "CarRental": "Server=YOURSERVER;Database=CarRentalDb;Trusted_Connection=True;TrustServerCertificate=True"
 }
-```
+
 
 ## Database Migration
 
