@@ -20,9 +20,9 @@ A simple car rental API developed using .NET 8, ASP.NET Core Web API, Entity Fra
 Example:
 
 json
-"ConnectionStrings": {
+``` "ConnectionStrings": {
   "CarRental": "Server=YOURSERVER;Database=CarRentalDb;Trusted_Connection=True;TrustServerCertificate=True"
-}
+} ```
 
 
 ## Database Migration
@@ -51,11 +51,6 @@ Update-Database -Project CarRental.Infrastructure -StartupProject CarRental.API
 2. Press `F5` or `Ctrl + F5`.
 3. Open Swagger in your browser:
 
-```text
-https://localhost:<port>/swagger
-```
-
-Replace `<port>` with the port displayed when the application starts.
 
 ## Run Tests
 
@@ -63,9 +58,6 @@ Open Test Explorer in Visual Studio:
 
 **Test → Test Explorer → Run All**
 
-Or run from the solution directory:
 
-```bash
-dotnet test
 ```
 
