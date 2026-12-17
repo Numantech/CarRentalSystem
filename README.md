@@ -21,7 +21,7 @@ Example:
 
 ```json
 "ConnectionStrings": {
-  "CarRental": "Server=localhost\\NUMANINSTANCE;Database=CarRentalDb;Trusted_Connection=True;TrustServerCertificate=True"
+  "CarRental": "Server=YOURSERVER;Database=CarRentalDb;Trusted_Connection=True;TrustServerCertificate=True"
 }
 ```
 
