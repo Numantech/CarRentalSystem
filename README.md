@@ -22,7 +22,8 @@ Example:
 ```json
  "ConnectionStrings": {
   "CarRental": "Server=YOURSERVER;Database=CarRentalDb;Trusted_Connection=True;TrustServerCertificate=True"
-}```
+}
+```
 
 
 ## Database Migration
